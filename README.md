@@ -2,9 +2,13 @@
 
 **Deutsch** · [English](README.en.md)
 
+### Wortsuchrätsel für Handy, Tablet und Rechner, auch ohne Internet und zum Ausdrucken
+
 [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777BB4?logo=php&logoColor=white)](#voraussetzungen)
 [![Lizenz: AGPLv3](https://img.shields.io/badge/Lizenz-AGPLv3-blue)](#lizenz)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Unterst%C3%BCtze%20mich-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/burnersen)
+
+Wortsuchrätsel als App zum Selbsthosten. Wörter mit dem Finger oder der Maus markieren, groß zoomen, eigene Wörter eintippen und als A4-PDF ausdrucken. Mit über 26.000 Wörtern in sechs Sprachen. Auf dem Server läuft PHP, im Browser schlichtes JavaScript und CSS. Keine Frameworks, keine Abhängigkeiten, kein Build-Schritt, kein MySQL.
 
 ## 🎮 [Jetzt spielen: suchsel.burnersen.de](https://suchsel.burnersen.de)
 
@@ -18,8 +22,6 @@ Wer Suchsel lieber auf dem eigenen Server betreiben möchte, kann das gern tun: 
   <a href="promo/suchsel-promo.mp4"><img src="promo/suchsel-promo.gif" alt="Suchsel in einer Minute: Thema wählen, Wörter wischen, Konfetti, Ausdrucken als PDF, eigene Wörter, dunkles Design, Zoom und Installieren als App" width="270"></a><br>
   <sub>🎬 Suchsel in einer Minute · <a href="promo/suchsel-promo.mp4">Video als MP4 zum Teilen</a></sub>
 </p>
-
-Wortsuchrätsel als App zum Selbsthosten. Wörter mit dem Finger oder der Maus markieren, groß zoomen, eigene Wörter eintippen und als A4-PDF ausdrucken. Mit über 26.000 Wörtern in sechs Sprachen. Auf dem Server läuft PHP, im Browser schlichtes JavaScript und CSS. Keine Frameworks, keine Abhängigkeiten, kein Build-Schritt, kein MySQL.
 
 Die App wird einmal vom Server geladen und läuft danach komplett auf dem Gerät, auch ohne Internet. Wer die Webseite im Browser öffnet, darf ein paar Rätsel ausprobieren (von Haus aus 10). Danach geht es mit der installierten App kostenlos und unbegrenzt weiter. Ein Hinweis oben auf der Seite lädt bei jedem Besuch dazu ein.
 
